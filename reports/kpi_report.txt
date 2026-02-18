@@ -1,0 +1,6 @@
+BUSINESS INTELLIGENCE KPI REPORT
+
+Total Sales: 15784950
+Total Orders: 1000
+Total Quantity: 25888
+Average Order Value: 15784.95
